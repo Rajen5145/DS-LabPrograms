@@ -1,10 +1,3 @@
-/*
- * Program 10: Hashing with linear probing
- * N employee records, each identified by a 4-digit key K, are stored in a
- * hash table HT of m memory locations (addresses 0 to m-1).
- * Hash function: H(K) = K mod m
- * Collisions are resolved using linear probing.
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -31,7 +24,6 @@ int hash(int key)
     return key % m;
 }
 
-/* Returns 1 if inserted, 0 if the table is full. */
 int insert(int key)
 {
     int start = hash(key);

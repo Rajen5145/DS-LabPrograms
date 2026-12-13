@@ -1,17 +1,11 @@
-/*
- * Program 3: Linear Queue and Circular Queue using arrays
- * Operations on each: Insert, Delete, Display
- */
 #include <stdio.h>
 #include <stdlib.h>
 
 #define MAX 5
 
-/* Linear queue */
 int lq[MAX];
 int lfront = -1, lrear = -1;
 
-/* Circular queue */
 int cq[MAX];
 int cfront = -1, crear = -1;
 
@@ -26,8 +20,6 @@ int readInt(int *x)
         ;
     return 0;
 }
-
-/* ---------- Linear queue ---------- */
 
 void linearInsert(int item)
 {
@@ -49,7 +41,7 @@ void linearDelete(void)
     }
     printf("Deleted element: %d\n", lq[lfront]);
     if (lfront == lrear)
-        lfront = lrear = -1; /* queue became empty */
+        lfront = lrear = -1;
     else
         lfront++;
 }
@@ -66,8 +58,6 @@ void linearDisplay(void)
         printf("%d ", lq[i]);
     printf("\n");
 }
-
-/* ---------- Circular queue ---------- */
 
 void circularInsert(int item)
 {
@@ -90,7 +80,7 @@ void circularDelete(void)
     }
     printf("Deleted element: %d\n", cq[cfront]);
     if (cfront == crear)
-        cfront = crear = -1; /* queue became empty */
+        cfront = crear = -1;
     else
         cfront = (cfront + 1) % MAX;
 }
@@ -110,8 +100,6 @@ void circularDisplay(void)
     }
     printf("\n");
 }
-
-/* ---------- Menus ---------- */
 
 void queueMenu(int circular)
 {

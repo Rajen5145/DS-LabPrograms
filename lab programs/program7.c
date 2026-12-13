@@ -1,8 +1,3 @@
-/*
- * Program 7: Doubly Linked List
- * Operations: Create list, Insert a new node to the left of a given node,
- *             Delete a node by value, Display
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -96,7 +91,7 @@ void insertLeft(int key, int data)
     if (target->prev != NULL)
         target->prev->next = node;
     else
-        head = node; /* inserting before the first node */
+        head = node;
     target->prev = node;
     printf("%d inserted to the left of %d\n", data, key);
 }

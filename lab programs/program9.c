@@ -1,9 +1,3 @@
-/*
- * Program 9: Graph traversal using an adjacency matrix
- *   a) Print all nodes reachable from a starting node using BFS
- *   b) Check whether the graph is connected using DFS
- * Vertices are numbered 0 to n-1.
- */
 #include <stdio.h>
 #include <stdlib.h>
 

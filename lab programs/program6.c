@@ -1,9 +1,3 @@
-/*
- * Program 6: Singly Linked List operations
- *   a) Sort, Reverse and Concatenate two linked lists
- *   b) Stack using a singly linked list
- *   c) Queue using a singly linked list
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -13,8 +7,8 @@ struct Node {
 };
 
 struct Node *list1 = NULL, *list2 = NULL;
-struct Node *top = NULL;                   /* stack */
-struct Node *front = NULL, *rear = NULL;   /* queue */
+struct Node *top = NULL;
+struct Node *front = NULL, *rear = NULL;
 
 int readInt(int *x)
 {
@@ -60,7 +54,6 @@ void freeList(struct Node *head)
     }
 }
 
-/* Builds a new list from user input and returns its head. */
 struct Node *createList(void)
 {
     struct Node *head = NULL, *tail = NULL, *node;
@@ -86,8 +79,6 @@ struct Node *createList(void)
     }
     return head;
 }
-
-/* ---------- a) Sort, Reverse, Concatenate ---------- */
 
 void sortList(struct Node *head)
 {
@@ -163,7 +154,7 @@ void listMenu(void)
             break;
         case 5:
             list1 = concatenate(list1, list2);
-            list2 = NULL; /* List 2's nodes now belong to List 1 */
+            list2 = NULL;
             printf("Concatenated List: ");
             display(list1);
             break;
@@ -180,8 +171,6 @@ void listMenu(void)
         }
     }
 }
-
-/* ---------- b) Stack using SLL ---------- */
 
 void push(int data)
 {
@@ -240,8 +229,6 @@ void stackMenu(void)
         }
     }
 }
-
-/* ---------- c) Queue using SLL ---------- */
 
 void enqueue(int data)
 {

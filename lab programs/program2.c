@@ -1,8 +1,3 @@
-/*
- * Program 2: Convert a parenthesized infix expression to postfix
- * Operands: single letters or digits
- * Operators: + - * / % ^   (^ is right-associative)
- */
 #include <stdio.h>
 #include <ctype.h>
 #include <string.h>
@@ -44,7 +39,6 @@ int precedence(char c)
     }
 }
 
-/* Returns 1 on success, 0 if the expression is invalid. */
 int infixToPostfix(const char *infix, char *postfix)
 {
     int i, j = 0;
@@ -65,24 +59,22 @@ int infixToPostfix(const char *infix, char *postfix)
             while (top != -1 && stack[top] != '(')
                 postfix[j++] = pop();
             if (top == -1)
-                return 0; /* no matching '(' */
-            pop();        /* discard '(' */
+                return 0;
+            pop();
         } else if (isOperator(c)) {
-            /* Pop operators of higher precedence, or equal precedence
-               when the incoming operator is left-associative. */
             while (top != -1 && stack[top] != '(' &&
                    (precedence(stack[top]) > precedence(c) ||
                     (precedence(stack[top]) == precedence(c) && c != '^')))
                 postfix[j++] = pop();
             push(c);
         } else {
-            return 0; /* invalid character */
+            return 0;
         }
     }
 
     while (top != -1) {
         if (stack[top] == '(')
-            return 0; /* no matching ')' */
+            return 0;
         postfix[j++] = pop();
     }
     postfix[j] = '\0';

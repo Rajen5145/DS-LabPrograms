@@ -1,8 +1,3 @@
-/*
- * Program 1: Stack using an array
- * Operations: Push, Pop, Peek, Display
- * Handles stack overflow and underflow.
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -11,7 +6,6 @@
 int stack[MAX];
 int top = -1;
 
-/* Reads an integer; returns 1 on success, 0 on invalid input. Exits on end of input. */
 int readInt(int *x)
 {
     int c;

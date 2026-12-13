@@ -1,8 +1,3 @@
-/*
- * Program 4: Singly Linked List - creation and insertion
- * Operations: Create list, Insert at beginning, Insert at position,
- *             Insert at end, Display
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -58,7 +53,6 @@ void insertEnd(int data)
     temp->next = node;
 }
 
-/* Positions start at 1. Position (length + 1) inserts at the end. */
 void insertAtPosition(int data, int pos)
 {
     struct Node *temp = head;

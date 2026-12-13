@@ -1,8 +1,3 @@
-/*
- * Program 5: Singly Linked List - deletion
- * Operations: Create list, Delete first, Delete a specified element,
- *             Delete last, Display
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -102,7 +97,7 @@ void deleteElement(int key)
         return;
     }
     if (prev == NULL)
-        head = temp->next; /* deleting the first node */
+        head = temp->next;
     else
         prev->next = temp->next;
     printf("Deleted element: %d\n", temp->data);
@@ -122,7 +117,7 @@ void deleteLast(void)
         temp = temp->next;
     }
     if (prev == NULL)
-        head = NULL; /* only one node */
+        head = NULL;
     else
         prev->next = NULL;
     printf("Deleted element: %d\n", temp->data);

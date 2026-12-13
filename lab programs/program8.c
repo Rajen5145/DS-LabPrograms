@@ -1,9 +1,3 @@
-/*
- * Program 8: Binary Search Tree
- * Operations: Construct BST, In-order, Pre-order and Post-order traversal,
- *             Display elements
- * Duplicate values are ignored.
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -77,7 +71,6 @@ void postorder(struct Node *root)
     printf("%d ", root->data);
 }
 
-/* Prints the tree sideways: root on the left, right subtree above it. */
 void displayTree(struct Node *root, int level)
 {
     int i;
